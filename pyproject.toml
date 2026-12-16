@@ -23,6 +23,7 @@ gpu = [
   "matplotlib",
   "statsmodels",
 ]
+data = ["transformers"]
 dev = ["pytest", "ruff", "aiohttp"]
 
 [tool.setuptools.packages.find]
